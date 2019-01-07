@@ -1,2 +1,5 @@
-# vd
-### uuhj
+# medidores 
+# repetidores
+# extender bridge
+# extender
+# gateway
